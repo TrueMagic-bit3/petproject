@@ -1,0 +1,23 @@
+h1{
+   color: black;
+   background-color:lightcoral;
+   text-align: center;
+}
+h3{
+    color: aquamarine;
+    background-color: brown;
+    text-align: center;
+}
+p{
+   color: lightcoral; 
+   background-color: lightblue;
+}
+img{
+    width:350px;
+}
+li{
+    color: brown;
+}
+h2{ 
+    text-align: center;
+}
